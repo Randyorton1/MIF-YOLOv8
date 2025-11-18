@@ -1,0 +1,2 @@
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_2560_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_640_640.jpg

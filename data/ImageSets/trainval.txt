@@ -1,0 +1,6 @@
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_2560_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_3200_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_3600_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\E033-01_640_640_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\JRDX-HN-DZ131+009_879_1920_640.jpg
+C:\Users\User\Desktop\code_MIF-YOLOv8\data\images\JRDX-HN-DZ131+023-3_640_3200_640.jpg

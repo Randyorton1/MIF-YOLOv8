@@ -1,0 +1,9 @@
+train: /root/codes/DeepLearning/YOLOv8/data/20240221data/ImageSets/train.txt
+val: /root/codes/DeepLearning/YOLOv8/data/20240221data/ImageSets/val.txt
+test: /root/codes/DeepLearning/YOLOv8/data/20240221data/ImageSets/test.txt
+
+# number of classes
+nc: 8
+
+# class names
+names: ['concave', 'crack', 'lack_of_fusion', 'lack_of_penetration', 'porosity', 'slag', 'undercut', 'burn_through']
